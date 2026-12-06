@@ -20,7 +20,7 @@ Let's look at the learning outcomes for each:
 
 To get started, students will begin by opening the "Homework" file and clicking on the "HW INSTRUCTIONS.pdf" and downloading the "HW ASSIGNMENT.py" to get the starter code. 
 
-When students have completed making the physics professor's homework solution, they will then have move on to the In Class Activity. In the "In Class Activity" folder, CSC110 instructor will find example slides and a worked-up solution for the activity. The activity builds on each other, so it's important to go in order. 
+When students have completed making the physics professor's homework solution, they will then have move on to the In Class Activity. In the "Inclassactivity" folder, CSC110 instructor will find example slides and a worked-up solution for the activity. The activity builds on each other, so it's important to go in order. 
 
 
 

@@ -1,10 +1,8 @@
 # CSC110 Final Activities | Foundations Path
 
-The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
+You are a physics professor trying to teach your students how to code and solve problems using python. You gave your students a homework problem they must use python to solve, so you have to make the solution set for the class!
 
-The _final exam_ will be similar in style and structure to the midterm exam. The exam is take home, open note, and untimed. It will be given as a Moodle quiz, and will open on the evening of Monday, December 14th, 2026. The exam period will close on **Tuesday, December 22, 2026, at 3:00 p.m.** 
-
-For _Learning by Crafting_, you’ll design two resources for a future CSC110 class: 
+First, 
 
 1. a homework assignment
 2. an in-class activity. 

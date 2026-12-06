@@ -33,11 +33,6 @@ def median_mean(prunedict):
     
     #returns justgrades list back ot main so it can be used in other functions
     return justgrades
-    
-    
-def sort_grades():
-    """sorts dictioanry file into maybe a list to get and sort by lowest grade to highest"""
-    pass
 
 
 def prune_grades(simpledict):
@@ -61,7 +56,6 @@ def prune_grades(simpledict):
 
 def get_file():
     """reads .csv file and compiles each grade/name into a dictioanry"""
-    
     
     #first, open the file and use read() to add all names and grades into the variable, contents
     grade_file = open("Grades for csc110.csv", "r")

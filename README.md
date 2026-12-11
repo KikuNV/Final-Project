@@ -11,7 +11,7 @@ Let's look at the learning outcomes for each:
 | **Basics of SymPy and NumPy** | Students will learn two very awesome packages called SymPy and NumPy that have numerous math functions|
 | **Problem Solving with Python** | Students will learn how to use python to solve a physics problem and how to turn mathmatical expressions into code|
 
-NOTE FOR GRAER: As this involves code we did not learn in class, the instructions leave very little room for additional methods of solving, which I know is against the rubric. The additional method of solving would be by learning additional Sympy and Numpy functions and implementing a 2D coordinate system to solve the equation. Students are welcome to do and learn this, but lists are much easier to grasp in csc110, especially to students with no physics background. 
+NOTE FOR GRADER: As this involves code we did not learn in class, the instructions leave very little room for additional methods of solving, which I know is against the rubric. The additional method of solving would be by learning additional Sympy and Numpy functions and implementing a 2D coordinate system to solve the equation. Students are welcome to do and learn this, but lists are much easier to grasp in csc110, especially to students with no physics background. 
 
 ## In-Class-Activity Learning Outcomes
 | Learning Outcome | What you will do |

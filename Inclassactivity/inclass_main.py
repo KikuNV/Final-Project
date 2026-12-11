@@ -7,8 +7,11 @@ def falingGrades(noWork, justgrades):
     for grade in justgrades:
         if grade <= 70:
             num_students = num_students+1
-    failures = ((noWork+num_students)/20) * 100
-    return failures
+    totalfailures = ((noWork+num_students)/20) * 100
+    failures =((num_students/(20-noWork)))*100
+
+    
+    return totalfailures, failures
 
 def median_mean(prunedict):
     """uses list to get the median and mean of all students"""
@@ -85,7 +88,8 @@ def main():
     simpledict = get_file()
     prunedict, noWork = prune_grades(simpledict)
     justgrades = median_mean(prunedict)
-    print("Not passing: ", falingGrades(noWork, justgrades), "% of class")
+    totalfailures, failures =falingGrades(noWork, justgrades)
+    print("Not passing total: ", totalfailures, "% of class","\nNot passing submitted:", failures, "%")
     
 if __name__ == "__main__":
     main()
